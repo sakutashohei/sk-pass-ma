@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>救急事前問診 受付対応マニュアル</title>
+    <style>
+        /* 印刷用設定 */
+        @media print {
+            body { background: #fff; margin: 0; padding: 0; }
+            .container { width: 100%; box-shadow: none; border: none; padding: 0; }
+            .no-print { display: none; }
+        }
+
+        /* 全体の見た目 */
+        body {
+            font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        /* 見出しデザイン */
+        h1 {
+            /* color: #2c3e50; 元の色 */
+            color: #1a73e8; /* 他の青色（#1a73e8）に合わせました */
+            border-bottom: 3px solid #1a73e8;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 24px;
+            text-align: center;
+        }
+        h2 {
+            background: #f4f8ff;
+            color: #1a73e8;
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-top: 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* お声がけの「セリフ」枠 */
+        .speech-box {
+            background-color: #e3f2fd; /* 薄い青 */
+            border-left: 6px solid #1a73e8; /* 左に濃い青の線 */
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+            font-size: 16px;
+            font-weight: bold;
+            color: #0d47a1;
+        }
+        .speech-label {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+            font-weight: normal;
+        }
+
+        /* 注意書きの枠 */
+        .note-box {
+            background-color: #fff3e0; /* 薄いオレンジ */
+            border: 1px solid #ffcc80;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .ng-mark {
+            color: #d32f2f;
+            font-weight: bold;
+            background: #ffebee;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-right: 5px;
+        }
+
+        /* Q&Aリスト */
+        .qa-list dt {
+            font-weight: bold;
+            margin-top: 15px;
+            color: #444;
+        }
+        .qa-list dd {
+            margin-left: 0;
+            margin-top: 5px;
+            padding-left: 15px;
+            border-left: 3px solid #ddd;
+            color: #555;
+        }
+
+        /* チェックリスト */
+        ul.checklist {
+            list-style: none;
+            padding: 0;
+        }
+        ul.checklist li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+        ul.checklist li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #1a73e8;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>救急事前問診 受付対応マニュアル</h1>
+
+    <div style="background:#f8f9fa; padding:15px; border-radius:6px; font-size:14px; margin-bottom:20px;">
+        <p style="margin:0;">
+            <strong>概要：</strong><br>
+            患者さんが入力した問診情報をQRコードで取り込むことで、現病歴・既往歴・疼痛スケール・年齢・体温の入力時間を短縮するシステムです。
+        </p>
+    </div>
+
+    <h2>1. まずは相手を見て判断</h2>
+    <p>すべての人にお願いする必要はありません。<strong>「スマホが使えそうな人」</strong>だけが対象です。</p>
+
+    <div class="note-box">
+        <span class="ng-mark">案内しなくていい人</span>
+        <ul style="margin: 5px 0 0 20px; font-size: 0.95em;">
+            <li>ご高齢の方、スマホの操作が苦手そうな方</li>
+            <li>痛みがひどく、辛そうな方</li>
+            <li>緊急性が高そうな方</li>
+        </ul>
+        <p style="margin: 10px 0 0 0; font-size: 0.9em;">
+            ※こうした方には、いつも通り「座ってお待ちください」とだけお伝えください。<br>
+            ※看護師が直接お話を聞きに行きます。
+        </p>
+    </div>
+
+    <h2>2. 受付でのお声がけ例</h2>
+
+    <p>受付カウンターのQRコードを示しながら、こうお伝えください。</p>
+
+    <div class="speech-label">▼ 基本の案内</div>
+    <div class="speech-box">
+        「待ち時間の間に、こちらのQRコードから問診の入力をお願いします」
+    </div>
+
+    <div class="speech-label">▼ 「終わったらどうするの？」と聞かれたら</div>
+    <div class="speech-box">
+        「最後にQRコードが出ますので、看護師に呼ばれた時にお見せください」
+    </div>
+
+    <div class="speech-label">▼ 「画面を消しちゃった！」と言われたら</div>
+    <div class="speech-box">
+        「もう一度、今のQRコードを読み込めば続きから再開できます」
+    </div>
+
+    <h2>3. よくある質問と答え方</h2>
+
+    <dl class="qa-list">
+        <dt>Q. 「体温はここで測るの？」</dt>
+        <dd>
+            「家で測ってきた体温を入れる欄です。今測っていなければ、<strong>『いいえ』を選んで進んでください。後ほど問診時に看護師が測定します</strong>」と伝えてください。
+        </dd>
+
+        <dt>Q. 「個人情報は大丈夫？ 送信されるの？」</dt>
+        <dd>
+            「送信ボタンはなく、<strong>お客様のスマホの中に一時的に保存されるだけ</strong>です。勝手に外部へ送られることはないのでご安心ください」と伝えてください。
+        </dd>
+
+        <dt>Q. 「LINEとか他のアプリを見てもいい？」</dt>
+        <dd>
+            「はい、画面を切り替えてもデータは消えません。お待ちの間はご自由にスマホをお使いください」と伝えてください。
+        </dd>
+    </dl>
+
+    <h2>4. 知っておくと便利なこと</h2>
+    <ul class="checklist">
+        <li><strong>入力は途中でやめても大丈夫</strong><br>もし入力が難しくて諦めた方がいても、看護師が後で口頭で聞くので問題ありません。</li>
+        <li><strong>24時間で自動消去</strong><br>患者さんのスマホに残ったデータは、24時間経つと自動的に消える安全な仕組みです。</li>
+    </ul>
+
+    <div style="margin-top:40px; text-align:center; font-size:12px; color:#999;">
+        医事課・救急外来 共有資料 <br>
+        文責：デジタルコミュニケーション室　作田（9770）
+    </div>
+</div>
+
+</body>
+</html>
